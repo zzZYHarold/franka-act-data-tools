@@ -1,0 +1,13 @@
+data/*
+!data/b_gripper_calibration.json
+.venv*/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+*.db3*
+*.mcap
+*.mp4
+*.parquet
